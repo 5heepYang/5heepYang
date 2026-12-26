@@ -1,20 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="206" viewBox="0 0 900 206" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="title desc">
   <title id="title">Hi, I’m Sheep</title>
-  <desc id="desc">I study software engineering at Sun Yat-sen University. I build AI applications and backend services in Go.</desc>
+  <desc id="desc">I study software engineering at Sun Yat-sen University. I build AI apps and Go services. I make image uploads resumable. I teach cameras to spot the right brick.</desc>
   <style>
     text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
-    .sub { fill: #46566c; font-size: 25px; }
-    .accent { fill: #215dd5; }
-    .cursor { animation: blink 1.6s ease-in-out infinite; }
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .12; } }
+    .school { fill: #46566c; font-size: 29px; }
+    .blue { fill: #215dd5; }
+    .terminal text { font: 600 30px "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .line { opacity: 0; }
+    .first { opacity: 1; }
+    .mask, .caret { transform: translateX(var(--length)); }
     @media (prefers-color-scheme: dark) {
       text { fill: #eff4ff; }
-      .sub { fill: #b9c8de; }
-      .accent { fill: #79b8ff; }
+      .school { fill: #b9c8de; }
+      .blue { fill: #79b8ff; }
     }
-    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: switchLine 18s linear var(--delay) infinite; }
+      .mask, .caret { animation: type 18s steps(var(--n), end) var(--delay) infinite; }
+      .caret rect { animation: blink 1.2s ease-in-out infinite; }
+      @keyframes switchLine {
+        0%, 33.32% { opacity: 1; }
+        33.33%, 100% { opacity: 0; }
+      }
+      @keyframes type {
+        0%, 1% { transform: translateX(0); }
+        11%, 29% { transform: translateX(var(--length)); }
+        33%, 100% { transform: translateX(0); }
+      }
+      @keyframes blink { 0%, 34%, 100% { opacity: 1; } 60%, 74% { opacity: .2; } }
+    }
   </style>
-  <text x="0" y="79" font-size="72" font-weight="700" letter-spacing="-3">Hi, I’m <tspan class="accent">Sheep</tspan><tspan class="accent cursor">_</tspan></text>
-  <text x="2" y="135" class="sub">I study software engineering at Sun Yat-sen University.</text>
-  <text x="2" y="172" class="sub">I build AI applications and backend services in Go.</text>
+  <text x="0" y="79" font-size="76" font-weight="700" letter-spacing="-3">Hi, I’m <tspan class="blue">Sheep</tspan></text>
+  <text x="2" y="131" class="school">I study software engineering at Sun Yat-sen University.</text>
+  <g class="terminal" transform="translate(3 189)">
+    <text class="blue">&gt;</text>
+    <g class="line first" transform="translate(36 0)" style="--delay:-2s; --n:32; --length:608px">
+      <clipPath id="clip0"><rect class="mask" transform="translate(608 0)" x="-850" y="-36" width="850" height="48"/></clipPath>
+      <text textLength="608" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">I build AI apps and Go services.</text>
+      <g class="caret" transform="translate(608 0)"><rect x="2" y="-24" rx="1" width="4" height="30" class="blue"/></g>
+    </g>
+    <g class="line" transform="translate(36 0)" style="--delay:4s; --n:31; --length:589px">
+      <clipPath id="clip1"><rect class="mask" transform="translate(589 0)" x="-850" y="-36" width="850" height="48"/></clipPath>
+      <text textLength="589" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">I make image uploads resumable.</text>
+      <g class="caret" transform="translate(589 0)"><rect x="2" y="-24" rx="1" width="4" height="30" class="blue"/></g>
+    </g>
+    <g class="line" transform="translate(36 0)" style="--delay:10s; --n:40; --length:760px">
+      <clipPath id="clip2"><rect class="mask" transform="translate(760 0)" x="-850" y="-36" width="850" height="48"/></clipPath>
+      <text textLength="760" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">I teach cameras to spot the right brick.</text>
+      <g class="caret" transform="translate(760 0)"><rect x="2" y="-24" rx="1" width="4" height="30" class="blue"/></g>
+    </g>
+  </g>
 </svg>
