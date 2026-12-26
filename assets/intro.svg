@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="206" viewBox="0 0 900 206" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Sheep</title>
+  <desc id="desc">I study software engineering at Sun Yat-sen University. I build AI applications and backend services in Go.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .sub { fill: #46566c; font-size: 25px; }
+    .accent { fill: #215dd5; }
+    .cursor { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .12; } }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eff4ff; }
+      .sub { fill: #b9c8de; }
+      .accent { fill: #79b8ff; }
+    }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <text x="0" y="79" font-size="72" font-weight="700" letter-spacing="-3">Hi, I’m <tspan class="accent">Sheep</tspan><tspan class="accent cursor">_</tspan></text>
+  <text x="2" y="135" class="sub">I study software engineering at Sun Yat-sen University.</text>
+  <text x="2" y="172" class="sub">I build AI applications and backend services in Go.</text>
+</svg>

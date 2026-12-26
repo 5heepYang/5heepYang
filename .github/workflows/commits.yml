@@ -1,0 +1,31 @@
+name: Refresh public commit chart
+on:
+  schedule:
+    - cron: '23 16 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/commits.py'
+      - '.github/workflows/commits.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-chart
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/commits.py
+      - name: Publish updated chart
+        run: |
+          git add assets/commits.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public commit chart"
+          git push
