@@ -1,23 +1,27 @@
 <p align="center">
-  <img src="assets/profile-banner.webp" alt="5heepYang，小羊与青蓝色照片卡片" width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-banner-motion.webp" type="image/webp">
+    <img src="assets/profile-banner.webp" alt="5heepYang，小羊和泛着青蓝光的照片卡片" width="100%">
+  </picture>
 </p>
-<p align="center">Hi! 我是sheep。</p>
 
-## 主要项目 · 软工集市图床
+<h1 align="center">你好，我是 Sheep</h1>
+<p align="center">中山大学 · 软件工程 · AI 应用开发</p>
 
-为软工集市提供图片与文档的上传、存储和直链服务，调用MinIO，配有 Vue 3 管理界面。
+## 关于我
 
-`Go` · `Gin` · `Vue 3` · `SQLite` · `MinIO` · `tus`
+- 我在中山大学学习软件工程，关注 AI 应用开发和 Go 后端。
+- 我开发和维护软工集市图床，也在探索怎样把视觉识别接到真实的产品交互里。
+- 在大湾区黑客松的「小搭」项目里，我负责软件部分，参与视觉模型接入、识别效果优化和端到端联调。
 
-| 功能 | 能做什么 |
+## 常用工具
+
+`Go` · `Python` · `JavaScript` · `Vue 3` · `Git`
+
+## 精选项目
+
+| 项目 | 简介 |
 | --- | --- |
-| **断点续传** | 网络中断后可从已有进度继续上传，单文件最高 150 MB。 |
-| **图片处理** | 自动生成缩略图，直链支持按需缩放。 |
-| **存储与管理** | 支持 MinIO 和本地磁盘存储，可在管理界面搜索文件、切换可见性。 |
-
-[查看图床源码 →](https://github.com/5heepYang/SSE_Market_ImageFilebed) · [上传 API 文档 ↗](https://github.com/5heepYang/SSE_Market_ImageFilebed/blob/main/docs/api-upload.md)
-
-
-## 其他项目
-
-**[逸森友会 · Yat-forest](https://github.com/5heepYang/Yat-forest)**   一个把校园树木认养、低碳打卡和 AI 凭证核验连起来的微信小程序。
+| [软工集市图床](https://github.com/5heepYang/SSE_Market_ImageFilebed) | 用 Go 和 Vue 3 搭建的图片与文件服务，支持断点续传、按需缩放和 MinIO 存储。 · [上传 API](https://github.com/5heepYang/SSE_Market_ImageFilebed/blob/main/docs/api-upload.md) |
+| [小搭 · AI for making](https://github.com/5heepYang/Bayhack) | 大湾区黑客松项目，用视觉识别和 3D 指引辅助积木拼装。 |
+| [逸森友会](https://github.com/5heepYang/Yat-forest) | 微信小程序，把校园树木认养、低碳打卡和 AI 凭证核验连在一起。我参与了地图模块。 |
