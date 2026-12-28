@@ -1,4 +1,4 @@
-<img src="assets/intro.svg?v=2" width="100%" alt="Hi, I’m Sheep. I study software engineering at Sun Yat-sen University. I build AI apps and Go services. I make image uploads resumable. I teach cameras to spot the right brick.">
+<img src="assets/intro.svg?v=2" width="100%" alt="Hi, I’m Sheep. SE freshman at Sun Yat-sen University.">
 
 ## What I’m working on
 
