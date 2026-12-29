@@ -1,6 +1,6 @@
 <img src="assets/sheep-123fee83.svg" width="100%" alt="Hi, I’m Sheep. SEer at Sun Yat-sen University.">
 
-**Research interests**    Computer Vision  Model Training  LLMs  Embodied AI
+**Research interests**    Computer Vision     Model Training      LLMs      Embodied AI
 
 **Tech stack**  ·  `Go`  `Python`  `TypeScript`  `Vue`  `React`  `Git`
 
