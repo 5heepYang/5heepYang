@@ -1,10 +1,8 @@
-<img src="assets/intro.svg?v=2" width="100%" alt="Hi, I’m Sheep. SE freshman at Sun Yat-sen University.">
+<img src="assets/intro.svg?v=3" width="100%" alt="Hi, I’m Sheep. First-year software engineering student at Sun Yat-sen University.">
 
-## What I’m working on
+**Research interests**  ·  Computer Vision · Model Training · Large Language Models (LLMs) · Embodied AI
 
-I maintain the image hosting service for SSE Market. Lately, I’ve also been exploring how computer vision can guide someone through a hands-on task, like finding the right brick for the next step of a build.
-
-**Tools I use**  ·  `Go`  `Python`  `TypeScript`  `Vue`  `React`  `Git`
+**Tech stack**  ·  `Go`  `Python`  `TypeScript`  `Vue`  `React`  `Git`
 
 ## Selected projects
 
@@ -24,12 +22,12 @@ I maintain the image hosting service for SSE Market. Lately, I’ve also been ex
   <tr>
     <td width="50%" valign="top">
       <strong>Xiaoda · AI for Making</strong><br><br>
-      I worked on visual recognition and connected it to step-by-step 3D building instructions.<br><br>
+      Computer vision identifies building blocks for step-by-step 3D instructions.<br><br>
       <sub>Computer vision · WebSocket · BayHack</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/5heepYang/Yat-forest"><strong>Yat Forest</strong></a><br><br>
-      I helped build the map students use to find and adopt trees on campus.<br><br>
+      An interactive campus map where students can find and adopt trees.<br><br>
       <sub>JavaScript · WeChat Mini Program</sub>
     </td>
   </tr>
