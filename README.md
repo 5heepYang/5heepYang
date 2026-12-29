@@ -1,8 +1,19 @@
 <img src="assets/sheep-123fee83.svg" width="100%" alt="Hi, I’m Sheep. SEer at Sun Yat-sen University.">
 
-**Research interests**    Computer Vision     Model Training      LLMs      Embodied AI
+### Research interests
 
-**Tech stack**  ·  `Go`  `Python`  `TypeScript`  `Vue`  `React`  `Git`
+Computer&nbsp;Vision &emsp;&emsp; Model&nbsp;Training &emsp;&emsp; LLMs &emsp;&emsp; Embodied&nbsp;AI
+
+### Tech stack
+
+<p>
+  <img src="assets/stack/go.svg" height="32" alt="Go">
+  <img src="assets/stack/python.svg" height="32" alt="Python">
+  <img src="assets/stack/typescript.svg" height="32" alt="TypeScript">
+  <img src="assets/stack/vuedotjs.svg" height="32" alt="Vue">
+  <img src="assets/stack/react.svg" height="32" alt="React">
+  <img src="assets/stack/git.svg" height="32" alt="Git">
+</p>
 
 ## Selected projects
 
@@ -21,7 +32,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Xiaoda · AI for Making</strong><br><br>
+      <a href="https://github.com/5heepYang/Bayhack"><strong>Xiaoda · AI for Making</strong></a><br><br>
       Computer vision identifies building blocks for step-by-step 3D instructions.<br><br>
       <sub>Computer vision · WebSocket · BayHack</sub>
     </td>
