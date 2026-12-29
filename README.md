@@ -1,4 +1,4 @@
-<img src="assets/sheep-a23f0174.svg" width="100%" alt="Hi, I’m Sheep. First-year software engineering student at Sun Yat-sen University.">
+<img src="assets/sheep-123fee83.svg" width="100%" alt="Hi, I’m Sheep. First-year software engineering student at Sun Yat-sen University.">
 
 **Research interests**    Computer Vision  Model Training  LLMs  Embodied AI
 

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Sheep</title>
+  <desc id="desc">First-year software engineering student at Sun Yat-sen University</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .school { fill: #46566c; }
+    .name text, .cursor { fill: #215dd5; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #eff4ff; }
+      .school { fill: #b9c8de; }
+      .name text, .cursor { fill: #79b8ff; }
+    }
+    .cursor { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .name text { animation-duration: 6s; animation-timing-function: steps(1, end); animation-iteration-count: infinite; }
+      .char1 { animation-name: letter1; }
+      .char2 { animation-name: letter2; }
+      .char3 { animation-name: letter3; }
+      .char4 { animation-name: letter4; }
+      .char5 { animation-name: letter5; }
+      .cursor { opacity: 1; animation: move 6s steps(1, end) infinite, blink 1s ease-in-out infinite; }
+      @keyframes letter1 { 0%, 93%, 100% { opacity: 0; } 4% { opacity: 1; } }
+      @keyframes letter2 { 0%, 90%, 100% { opacity: 0; } 8% { opacity: 1; } }
+      @keyframes letter3 { 0%, 87%, 100% { opacity: 0; } 12% { opacity: 1; } }
+      @keyframes letter4 { 0%, 84%, 100% { opacity: 0; } 16% { opacity: 1; } }
+      @keyframes letter5 { 0%, 81%, 100% { opacity: 0; } 20% { opacity: 1; } }
+      @keyframes move {
+        0%, 93%, 100% { transform: translateX(225px); }
+        4%, 90% { transform: translateX(273px); }
+        8%, 87% { transform: translateX(316px); }
+        12%, 84% { transform: translateX(356px); }
+        16%, 81% { transform: translateX(396px); }
+        20% { transform: translateX(440px); }
+      }
+      @keyframes blink { 0%, 30%, 100% { opacity: 1; } 55%, 75% { opacity: .12; } }
+    }
+  </style>
+  <text x="0" y="76" font-size="76" font-weight="700" letter-spacing="-3">Hi, I’m</text>
+  <g class="name" font-size="76" font-weight="700">
+    <text y="76" class="char1" x="225">S</text>
+    <text y="76" class="char2" x="273">h</text>
+    <text y="76" class="char3" x="316">e</text>
+    <text y="76" class="char4" x="356">e</text>
+    <text y="76" class="char5" x="396">p</text>
+  </g>
+  <rect class="cursor" x="4" y="22" width="4" height="68" rx="2"/>
+  <text x="2" y="129" font-size="27" class="school">First-year software engineering student at Sun Yat-sen University</text>
+</svg>
