@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" role="img">
-<title>38 commits · Nov 08 – Dec 27, 2026</title>
+<title>39 commits · Nov 08 – Dec 29, 2026</title>
 <style>
     text { font-family: Arial, Helvetica, sans-serif; fill: #526178; font-size: 16px; }
     .strong { fill: #172033; font-size: 21px; font-weight: bold; }
@@ -18,8 +18,8 @@
       @keyframes reveal { from { opacity: .2; } to { opacity: 1; } }
     }
   </style>
-<text x="3" y="24" class="strong">38 commits</text>
-<text x="897" y="24" text-anchor="end">Nov 08 – Dec 27, 2026</text>
+<text x="3" y="24" class="strong">39 commits</text>
+<text x="897" y="24" text-anchor="end">Nov 08 – Dec 29, 2026</text>
 <g class="week" style="animation-delay:0ms">
 <g><title>2026-11-08: 0 commits</title>
 <circle cx="16" cy="170" r="3" class="base"/>
@@ -237,7 +237,14 @@
 <g><title>2026-12-27: 0 commits</title>
 <circle cx="800" cy="170" r="3" class="base"/>
 </g>
-<text x="839" y="202" class="strong" text-anchor="middle">0</text>
+<g><title>2026-12-28: 1 commits</title>
+<circle cx="813" cy="170" r="3" class="base"/>
+<circle cx="813" cy="158" r="4.5" class="mark"/>
+</g>
+<g><title>2026-12-29: 0 commits</title>
+<circle cx="826" cy="170" r="3" class="base"/>
+</g>
+<text x="839" y="202" class="strong" text-anchor="middle">1</text>
 <text x="839" y="227" text-anchor="middle">Dec 27</text>
 </g>
 </svg>
