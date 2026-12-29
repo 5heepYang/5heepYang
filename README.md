@@ -1,4 +1,4 @@
-<img src="assets/sheep-123fee83.svg" width="100%" alt="Hi, I’m Sheep. SEer at Sun Yat-sen University.">
+<img src="assets/sheep-9bc88e0a.svg" width="100%" alt="Hi, I’m Sheep. SEer at Sun Yat-sen University. A little sheep hops beside my name.">
 
 ### Research interests
 
