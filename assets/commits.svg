@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" role="img">
-<title>49 commits · Nov 08 – Dec 31, 2026</title>
+<title>49 commits · Nov 08 – Jan 01, 2027</title>
 <style>
     text { font-family: Arial, Helvetica, sans-serif; fill: #526178; font-size: 16px; }
     .strong { fill: #172033; font-size: 21px; font-weight: bold; }
@@ -19,7 +19,7 @@
     }
   </style>
 <text x="3" y="24" class="strong">49 commits</text>
-<text x="897" y="24" text-anchor="end">Nov 08 – Dec 31, 2026</text>
+<text x="897" y="24" text-anchor="end">Nov 08 – Jan 01, 2027</text>
 <g class="week" style="animation-delay:0ms">
 <g><title>2026-11-08: 0 commits</title>
 <circle cx="16" cy="170" r="3" class="base"/>
@@ -259,6 +259,9 @@
 </g>
 <g><title>2026-12-31: 0 commits</title>
 <circle cx="852" cy="170" r="3" class="base"/>
+</g>
+<g><title>2027-01-01: 0 commits</title>
+<circle cx="865" cy="170" r="3" class="base"/>
 </g>
 <text x="839" y="202" class="strong" text-anchor="middle">10</text>
 <text x="839" y="227" text-anchor="middle">Dec 27</text>
